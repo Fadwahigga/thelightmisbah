@@ -1,0 +1,10 @@
+:root{--bg:#F4ECDC;--ink:#1E2A28;--muted:rgba(30,42,40,.68);--gold:#9A7A2E;--line:rgba(30,42,40,.14)}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cormorant Garamond',serif;font-size:19px;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:48px 16px 96px}
+h1{font-weight:600;font-size:40px;line-height:1.1;margin:0 0 6px}
+h2{font-weight:600;font-size:26px;margin:40px 0 6px}
+.lead{color:var(--muted);margin:0 0 32px}
+a{color:var(--gold)}
+nav{font-size:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:32px}
+nav a{margin-right:16px}
+ul{padding-left:22px}

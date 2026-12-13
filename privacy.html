@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="./">The Light | المصباح</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="lead">Last updated 13 December 2026</p>
+
+<p>The Light Misbah is a private publishing tool. It uploads the videos of The Light (المصباح), a channel of short Quran tafsir lessons, to the channel's own TikTok account. It has no public sign-up, and the only TikTok account it connects to is the channel's own.</p>
+
+<h2>What we collect</h2>
+<ul>
+<li>When the channel owner authorises the app, TikTok returns an access token and a refresh token, and basic profile information (open ID, display name and avatar) through the <code>user.info.basic</code> scope.</li>
+<li>When a video is posted, TikTok returns a publish ID and the post status.</li>
+</ul>
+<p>We do not collect any information about people who watch, like or comment on the videos.</p>
+
+<h2>How we use it</h2>
+<ul>
+<li>The tokens are used only to upload and publish the channel's own videos through the TikTok Content Posting API (<code>video.upload</code> and <code>video.publish</code> scopes).</li>
+<li>The profile information is used only to confirm that the connected account is the channel's account, and to read the posting options TikTok allows for it.</li>
+<li>The publish ID and status are used to record which videos have been posted, so that none is posted twice.</li>
+</ul>
+
+<h2>Storage and sharing</h2>
+<p>Tokens are stored as encrypted secrets in the channel's private GitHub repository, where the publishing job runs. Records of posted videos are kept in the same repository. We do not sell, rent or share any of this information with anyone, and we do not use it for advertising.</p>
+
+<h2>Retention and removal</h2>
+<p>Tokens are kept while the app is in use. The channel owner can revoke access at any time in TikTok under Settings and privacy, Security, Manage app permissions, after which the stored tokens stop working and are removed from the repository.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be raised at <a href="https://github.com/Fadwahigga/thelightmisbah/issues">github.com/Fadwahigga/thelightmisbah/issues</a>.</p>
+</main>
+</body>
+</html>
